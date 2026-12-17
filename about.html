@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Гостевой дом Уютный берег: номера, услуги, цены и контакты.">
+	<title>О гостевом доме — Уютный берег</title>
+	<link rel="stylesheet" href="styles.css">
+	<link rel="stylesheet" href="accessibility.css">
+	<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+	<div class="page-shell">
+	<header class="site-header">
+		<a class="brand" href="index.html" aria-label="Гостевой дом Уютный берег — главная страница">
+			<img src="images/logo.svg" alt="Логотип гостевого дома Уютный берег" width="220" height="90">
+		</a>
+		<div class="header-copy">
+			<p class="eyebrow">Тихий отдых в городе</p>
+			<h1>Гостевой дом «Уютный берег»</h1>
+			<p>Комфортные номера, домашний завтрак и тёплый приём.</p>
+			<button type="button" id="print-mode-toggle" class="button button-light print-toggle" aria-pressed="false">Версия для печати</button>
+		</div>
+	</header>
+	<nav class="main-nav" aria-label="Основная навигация">
+		<ul>
+			<li><a href="index.html">Главная</a></li>
+			<li><a href="about.html" aria-current="page">О гостевом доме</a></li>
+			<li><a href="catalog.php">Номера и услуги</a></li>
+			<li><a href="price.php">Цены</a></li>
+			<li><a href="contacts.html">Контакты</a></li>
+		</ul>
+	</nav>
+		<div class="page-layout">
+			<aside class="sidebar">
+				<section class="side-card">
+					<h2>Почему у нас?</h2>
+					<ul class="check-list">
+						<li>Тихие и чистые номера</li>
+						<li>Завтрак по-домашнему</li>
+						<li>Бесплатный Wi-Fi</li>
+						<li>Удобное расположение</li>
+					</ul>
+				</section>
+				<section class="side-card side-contact">
+					<h2>Бронирование</h2>
+					<p>Поможем выбрать номер и ответим на вопросы.</p>
+					<a class="button button-light" href="contacts.html">Связаться с нами</a>
+				</section>
+				<img class="sidebar-photo" src="images/garden.jpg" alt="Гостевой дом среди зелёного сада">
+			</aside>
+			<main class="main-content">
+				<section class="content-section">
+					<p class="eyebrow">Наша история</p><h2>Место, где можно выдохнуть</h2>
+					<p class="lead">Гостевой дом «Уютный берег» создан для гостей, которым важно чувствовать себя спокойно и свободно даже вдали от дома.</p>
+					<p>Мы придерживаемся простых принципов: чистые помещения, доброжелательное общение, понятные цены и помощь гостям в бытовых вопросах. Наша команда подскажет, где поужинать, как добраться до нужного места и чем заняться в свободное время.</p>
+					<img class="content-photo" src="images/house.jpg" alt="Здание и зелёная территория гостевого дома">
+				</section>
+				<section class="stat-grid"><div><strong>12</strong><span>уютных номеров</span></div><div><strong>24/7</strong><span>приём обращений</span></div><div><strong>Wi-Fi</strong><span>для всех гостей</span></div></section>
+				<section class="content-section"><h2>Наши правила</h2><ul class="check-list"><li>Заселение по предварительному бронированию.</li><li>Тихие часы — с 22:00 до 08:00.</li><li>Курение внутри здания запрещено.</li><li>Дополнительные пожелания лучше сообщить заранее.</li></ul></section>
+			</main>
+		</div>
+	<footer class="site-footer">
+		<p><strong>Гостевой дом «Уютный берег»</strong></p>
+		<p>Москва, ул. Тверская, д. 7</p>
+		<p>Телефон: <a href="tel:+74950000000">+7 (495) 000-00-00</a> · Почта: <a href="mailto:info@uyutbereg.example">info@uyutbereg.example</a></p>
+		<p class="copyright">Учебный проект · Лабораторная работа № 2</p>
+	</footer>
+	</div>
+	<script src="js/site.js"></script>
+	<script src="js/accessibility.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/auth.js"></script>
+    <script src="js/stats-collector.js"></script>
+</body>
+</html>

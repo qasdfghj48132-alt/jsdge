@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Гостевой дом Уютный берег: номера, услуги, цены и контакты.">
+	<title>Номера и услуги — Уютный берег</title>
+	<link rel="stylesheet" href="styles.css">
+	<link rel="stylesheet" href="accessibility.css">
+	<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+	<div class="page-shell">
+	<header class="site-header">
+		<a class="brand" href="index.html" aria-label="Гостевой дом Уютный берег — главная страница">
+			<img src="images/logo.svg" alt="Логотип гостевого дома Уютный берег" width="220" height="90">
+		</a>
+		<div class="header-copy">
+			<p class="eyebrow">Тихий отдых в городе</p>
+			<h1>Гостевой дом «Уютный берег»</h1>
+			<p>Комфортные номера, домашний завтрак и тёплый приём.</p>
+			<button type="button" id="print-mode-toggle" class="button button-light print-toggle" aria-pressed="false">Версия для печати</button>
+		</div>
+	</header>
+	<nav class="main-nav" aria-label="Основная навигация">
+		<ul>
+			<li><a href="index.html">Главная</a></li>
+			<li><a href="about.html">О гостевом доме</a></li>
+			<li><a href="catalog.php" aria-current="page">Номера и услуги</a></li>
+			<li><a href="price.php">Цены</a></li>
+			<li><a href="contacts.html">Контакты</a></li>
+		</ul>
+	</nav>
+		<div class="page-layout">
+			<aside class="sidebar">
+				<section class="side-card">
+					<h2>Почему у нас?</h2>
+					<ul class="check-list">
+						<li>Тихие и чистые номера</li>
+						<li>Завтрак по-домашнему</li>
+						<li>Бесплатный Wi-Fi</li>
+						<li>Удобное расположение</li>
+					</ul>
+				</section>
+				<section class="side-card side-contact">
+					<h2>Бронирование</h2>
+					<p>Поможем выбрать номер и ответим на вопросы.</p>
+					<a class="button button-light" href="contacts.html">Связаться с нами</a>
+				</section>
+				<img class="sidebar-photo" src="images/garden.jpg" alt="Гостевой дом среди зелёного сада">
+			</aside>
+			<main class="main-content">
+				<section class="content-section">
+					<p class="eyebrow">Размещение</p>
+					<h2>Выберите свой вариант отдыха</h2>
+					<p class="lead">В каждом номере есть собственная ванная комната, полотенца, шкаф для вещей и доступ к Wi-Fi.</p>
+				</section>
+
+				<section class="filter-panel" aria-labelledby="filter-title">
+					<div class="filter-heading">
+						<div>
+							<p class="eyebrow">Подбор размещения</p>
+							<h2 id="filter-title">Умный фильтр номеров</h2>
+							<p>Выберите параметры — доступные варианты автоматически обновятся.</p>
+						</div>
+						<button class="button button-light filter-reset" id="reset-filters" type="button">Сбросить фильтры</button>
+					</div>
+					<div class="filter-controls">
+						<div class="filter-field">
+							<label for="filter-type">Тип номера</label>
+							<select id="filter-type">
+								<option value="all">Любой тип</option>
+							</select>
+						</div>
+						<div class="filter-field">
+							<label for="filter-guests">Количество гостей</label>
+							<select id="filter-guests">
+								<option value="all">Не важно</option>
+							</select>
+						</div>
+						<div class="filter-field">
+							<label for="filter-price">Максимальная цена за ночь</label>
+							<select id="filter-price">
+								<option value="all">Без ограничения</option>
+							</select>
+						</div>
+						<label class="filter-checkbox" for="filter-extra">
+							<input type="checkbox" id="filter-extra">
+							<span>Нужно дополнительное место</span>
+						</label>
+					</div>
+					<p class="filter-hint">Подсказка: недоступные значения отключаются автоматически, если по ним не останется подходящих номеров.</p>
+					<p class="filter-results" id="filter-results" aria-live="polite">Загружаем варианты…</p>
+				</section>
+
+				<section class="room-grid" id="room-grid" aria-live="polite" aria-label="Подходящие номера">
+					<p>Загружаем номера…</p>
+				</section>
+
+				<section class="service-row" id="breakfast">
+					<img src="images/breakfast.jpg" alt="Завтрак с напитками и свежими продуктами">
+					<div>
+						<p class="eyebrow">Дополнительные услуги</p>
+						<h2>Завтрак и забота о деталях</h2>
+						<p>По предварительному запросу можно заказать завтрак, раннее заселение или трансфер. Доступны хранение багажа и рекомендации по местным достопримечательностям.</p>
+						<a class="text-link" href="contacts.html">Уточнить доступность →</a>
+					</div>
+				</section>
+			</main>
+		</div>
+	<footer class="site-footer">
+		<p><strong>Гостевой дом «Уютный берег»</strong></p>
+		<p>Москва, ул. Тверская, д. 7</p>
+		<p>Телефон: <a href="tel:+74950000000">+7 (495) 000-00-00</a> · Почта: <a href="mailto:info@uyutbereg.example">info@uyutbereg.example</a></p>
+		<p class="copyright">Учебный проект · Лабораторная работа № 3</p>
+	</footer>
+	</div>
+	<script src="js/site.js"></script>
+	<script src="js/smart-filter.js"></script>
+	<script src="js/accessibility.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/auth.js"></script>
+    <script src="js/stats-collector.js"></script>
+</body>
+</html>
